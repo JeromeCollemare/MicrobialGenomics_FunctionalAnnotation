@@ -17,24 +17,23 @@ keypoints:
 
 In this exercise, we want to identify a candidate biosynthetic gene cluster (BGC) for the production of taladerxine C by the fungus *Periconia macrospinosa*.
 
-This molecule is an aromatic polyketide with three benzene rings, of which one is reduced, it is a dimer and it is structurally related to the viriditoxin compound for which the BGC is characterized in *Paecilomyces variotii*
+This molecule is an aromatic polyketide with three benzene rings, of which one is reduced, it is a dimer and it is structurally related to the viriditoxin compound for which the BGC is characterized in *Paecilomyces variotii*.
 
 Based on these observations, we can elaborate several hypotheses that will guide the genome mining:
-1) The biosynthesis involves a non-reducing polyketide synthase (nrPKS)
-2) A laccase is involved in making the dimer
-3) A short chain dehydrogenase/reductase is involved in reducing the ring
+1) The biosynthesis involves a non-reducing polyketide synthase (nrPKS) similar to vdtA in the viriditoxin pathway
+2) A laccase is involved in making the dimer, similar to vdtB in the viriditoxin pathway
+3) A short chain dehydrogenase/reductase is involved in reducing the ring, similar to vdtF in the viriditoxin pathway
 4) The three genes in *P. macrospinosa* are homologs of the viriditoxin BGC genes
 
 #  Genome mining
 
-To start the genome mining, we first need to retrieve the assembly and gene prediction. On the NCBI genome repository, download the assembly file (.fasta) and gene prediction (annotation features) file (.gff) for *Periconia macrospinosa*
+We first need to retrieve the assembly and gene prediction. The assembly file (.fasta) and gene prediction (annotation features) file (.gff) for *Periconia macrospinosa* were downloaded from the NCBI genome repository and are available on the server.
 
-The second step is to use fungiSMASH (https://fungismash.secondarymetabolites.org/#!/start) to identify genomic regions that encode putative BGCs. Upload the assembly and gff files. Select extra features: “MIBiG cluster comparison”, “Cluster Pfam analysis”, “Pfam-based GO term annotation”. It will take about 30 minutes
+To start the genome mining, we first use fungiSMASH (https://fungismash.secondarymetabolites.org/#!/start) to identify genomic regions that encode putative BGCs. Upload the assembly and gff files. Select extra features: “MIBiG cluster comparison”, “Cluster Pfam analysis”, “Pfam-based GO term annotation”. It will take about 30 minutes
 
-While fungiSMASH is running, go back to the NCBI homepage and search for the vdtA
-(viriditoxin nrPKS) and vdtB (viriditoxin laccase) proteins in the NCBI Protein repository. Copy the protein sequences in fasta format in a text file.
+While fungiSMASH is running, go to the NCBI homepage and search for the vdtA (viriditoxin nrPKS) and vdtB (viriditoxin laccase) proteins in the NCBI Protein repository. Copy the protein sequences in fasta format in a text file.
 
-Run BlastP on NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) using the vdtA and vdtB sequences as query, and choose as Organism (in Choose search set box) Periconia macrospinosa (taxid:97972).
+Run BlastP on NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) using the vdtA and vdtB sequences as query, and choose as Organism (in Choose search set box) *Periconia macrospinosa* (taxid:97972).
 
 Click on the accession number of the best hit for each search to access information about the *P. macrospinosa* protein and retrieve information about the CDS (“locus tag” and “coded by” which corresponds to gene IDs and scaffold number and genome coordinates).
 

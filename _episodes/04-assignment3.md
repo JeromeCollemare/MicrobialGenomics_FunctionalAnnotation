@@ -15,7 +15,7 @@ keypoints:
 
 In this exercise, you will determine **if proteins from *Z. tritici* contain conserved motifs**. These motifs or patterns often indicate specific protein structures or sub-cellular localization. Again, there are many different tools, but you will test three that are commonly used: signalP and tmhmm predicts signal peptides and transmembrane domains respectively, while targetP predict sub-cellular localizations.
 
-Using SignalP (https://services.healthtech.dtu.dk/services/SignalP-4.1/), tmhmm (https://services.healthtech.dtu.dk/services/TMHMM-2.0/), and TargetP (https://services.healthtech.dtu.dk/services/TargetP-2.0/) manuals or help, prepare suitable commands.
+Using **SignalP** (https://services.healthtech.dtu.dk/services/SignalP-4.1/), **tmhmm** (https://services.healthtech.dtu.dk/services/TMHMM-2.0/), and **TargetP** (https://services.healthtech.dtu.dk/services/TargetP-2.0/) manuals or help, prepare suitable commands.
 
 Execute the three searches with the minimum number of arguments (if any) and using the file **~/data/fungalgenomics\_collemare/day1/Mycgr3.100proteins.fasta**. Save the results in text files.
 NB: help of tmhmm is not easy to find, for a short output, use the parameter --short
@@ -47,7 +47,7 @@ Compare the results from the three tools.
 > {: .solution}
 {: .challenge}
 
-You used SignalP 4.0, tmhmm 2.0 and TargetP 2.0. Updates or new tools are regularly released and often lead to more accurate predictions. SignalP 6.0 and deepTMHMM 1.0 are newer versions of the tools you used and they are available online (https://services.healthtech.dtu.dk/services/SignalP-6.0/ and https://services.healthtech.dtu.dk/services/DeepTMHMM-1.0/).
+You used SignalP 4.0, tmhmm 2.0 and TargetP 2.0. Updates or new tools are regularly released and often lead to more accurate predictions. **SignalP 6.0 and deepTMHMM 1.0** are newer versions of the tools you used and they are available online (https://services.healthtech.dtu.dk/services/SignalP-6.0/ and https://services.healthtech.dtu.dk/services/DeepTMHMM-1.0/).
 
 Using the file **~/data/fungalgenomics\_collemare/day1/Mycgr3.100proteins.fasta**, run these tools with the online interface wiht parameters for Eukaryotes and short outputs.
 

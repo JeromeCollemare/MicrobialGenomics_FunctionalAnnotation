@@ -6,6 +6,20 @@ permalink: index.html  # Is the only page that don't follow the partner /:path/i
 
 This lesson uses the [Software Carpentry]({{ site.swc_site }}) and [Data Carpentry]({{ site.dc_site }}) lesson template.
 
+> ## Learning objectives
+>
+> 0. understand how to predict protein functions
+> 1. think critically about results obtained with bioinformatics tools
+> 2. find relevant information yourself
+> 3. learn how to perform typical –omics data analyses to identify candidate genes for further functional analyses
+{: .checklist}
+
+> ## Practical information
+> Course page: https://jeromecollemare.github.io/MicrobialGenomics_FunctionalAnnotation/
+> 
+> Data for assignments on server B-MBIMIGE2024: ~/data/fungalgenomics_jc/day1 and ~/data/fungalgenomics_jc/day2
+{: .prereq}
+
 
 > ## Overview of the module
 >

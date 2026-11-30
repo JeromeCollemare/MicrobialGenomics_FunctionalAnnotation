@@ -109,7 +109,7 @@ Use the information from the Blast analysis to identify the corresponding fungiS
 
 So far, the combination of BLAST and locus analysis indicate that we have found a promising BGC candidate for the production of talaroderxine C.
 
-> ## Question 5
+> ## Question 6
 > 
 > What is the next step to link this BGC to the production of Talaroderxine C?
 >

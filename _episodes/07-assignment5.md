@@ -41,7 +41,9 @@ NB: to facilitate analyses, it is recommended to create new tabs with selected s
 
 > ## Question 2
 > 
-> Which column should you use to sort the data and differentiate between significantly and non-significantly regulated genes? How many genes are significantly up-regulated *in planta*? How many genes are significantly down-regulated *in planta*?
+> Which column should you use to sort the data and differentiate between significantly and non-significantly regulated genes?
+> How many genes are significantly up-regulated *in planta*?
+> How many genes are significantly down-regulated *in planta*?
 >
 >> ## Solution
 >> 
@@ -54,7 +56,9 @@ Let’s focus on genes that are commonly associated with virulence, secreted pro
 
 > ## Question 3
 > 
-> Which criteria do you need to use to identify putatively secreted proteins? What is the size of the predicted secretome? Compare the number of predicted secreted proteins in each category (significantly up- and down-regulated).
+> Which criteria do you need to use to identify putatively secreted proteins?
+> What is the size of the predicted secretome?
+> Compare the number of significantly up- and down-regulated predicted secreted proteins.
 >
 >> ## Solution
 >> 
@@ -63,13 +67,15 @@ Let’s focus on genes that are commonly associated with virulence, secreted pro
 > {: .solution}
 {: .challenge}
 
+Among secreted proteins, those shorter than 300 amino acids are particularly interesting because they correspond to protein effectors.
+
 > ## Question 4
 > 
-> What are the characteristics of SSPs? How many of the predicted up-regulated or down-regulated genes encode SSPs?
+> Add an additional sorting according to the protein length. How many of the predicted up-regulated or down-regulated genes encode SSPs?
 >
 >> ## Solution
 >> 
->> SSPs are secreted proteins that are shorter than 300 amino acids (by convention) and contains several cysteine residues (this data is not available for you, so it is not considered here). Add an additional sorting according to the protein length. There is a total of 327 SSPs encoded in the genome, out of which 56 and 52 are significantly up- and down-regulated, respectively.
+>> SSPs are secreted proteins that are shorter than 300 amino acids (by convention) and contains several cysteine residues (this data is not available for you, so it is not considered here). There is a total of 327 SSPs encoded in the genome, out of which 56 and 52 are significantly up- and down-regulated, respectively.
 >>
 > {: .solution}
 {: .challenge}
@@ -101,7 +107,8 @@ Another way to analyse this data is to look at the differentially regulated gene
 
 > ## Question 7
 > 
-> How many SSPs are in this list? Can you identify interesting functions that might be important in the pathogenicity of *Z. tritici*
+> How many SSPs are in this list?
+> Can you identify interesting functions that occur several times in the list and might be important for the pathogenicity of *Z. tritici*
 >
 >> ## Solution
 >> 

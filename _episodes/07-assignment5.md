@@ -20,7 +20,7 @@ While comparative functional genomics is useful to identify candidate genes, it 
 
 **Genes involved in virulence are expected to be specifically expressed during the infection process**, and not *in vitro*. Here, you will identify categories of genes in *Z. tritici* that are expressed during infection of wheat as they may be involved in pathogenicity. The RNAseq data you previously used is available on the server (**~/data/fungalgenomics\_collemare/day2/Expression.txt**).
 
-In Excel (or similar spreadsheet software) or using the Terminal, combine the file that contain FPKM values from *in vitro* and *in planta* conditions (**~/data/fungalgenomics\_collemare/day2/Expression.txt**) with the functional annotation file of *Z. tritici* (**~/data/fungalgenomics\_collemare/day2/_funannot.Mycgr3.txt**).
+In Excel (or similar spreadsheet software) or using the Terminal, combine the file that contain FPKM values from *in vitro* and *in planta* conditions (**~/data/fungalgenomics\_collemare/day2/Expression.txt**) with the functional annotation file of *Z. tritici* (**~/data/fungalgenomics\_collemare/day2/funannot.Mycgr3.txt**).
 
 NB: pay attention to the order of the genes in each file. delete lines that do not start with a gene id.
 
@@ -80,8 +80,8 @@ Let’s focus on genes that are commonly associated with virulence, secreted pro
 >
 >> ## Solution
 >> 
->> 35 out of 56 up-regulated SSPs do not have any conserved domain, which is a very common feature of SSPs. It is difficult to know what could be their role. Other interesting functions are 2 hydrophobins (Mycgr3|95491 and Mycgr3|96543), 2 proteases (Mycgr3|30802 and Mycgr3|91252), two putative toxic effectors (Mycgr3|111636 and Mycgr3|88451), one chloroperoxidase (Mycgr3 67060) and 3 carbohydrate-active enzymes (Mycgr3|105871, Mycgr3|74453 and Mycgr3|30121), which are functions that have been reported in the virulence of other plant pathogens.*
->> 33 out of 52 down-regulated SSPs do not have any conserved domain. 1 hydrophobin (Mycgr3|48129), 3 carbohydrate-active enzymes (Mycgr3|33493, Mycgr3|104658, Mycgr3|71724) and 2 proteases (Mycgr3|76021, Mycgr3|49854) are also down-regulated and thus are unlikely involved in virulence. Surprisingly, proteins known to play a role in virulence are also down-regulated here: cerato-platanin toxin (Mycgr3|39947), CFEM-domain effectors (Mycgr3|94274, Mycgr3|98580) and LysM effector (Mycgr3|111221).
+>> 35 out of 56 up-regulated SSPs do not have any conserved domain, which is a very common feature of SSPs. It is difficult to know what could be their role. Other interesting functions are 2 hydrophobins (Mycgr3\|95491 and Mycgr3\|96543), 2 proteases (Mycgr3\|30802 and Mycgr3\|91252), two putative toxic effectors (Mycgr3\|111636 and Mycgr3\|88451), one chloroperoxidase (Mycgr3\|67060) and 3 carbohydrate-active enzymes (Mycgr3\|105871, Mycgr3\|74453 and Mycgr3\|30121), which are functions that have been reported in the virulence of other plant pathogens.*
+>> 33 out of 52 down-regulated SSPs do not have any conserved domain. 1 hydrophobin (Mycgr3\|48129), 3 carbohydrate-active enzymes (Mycgr3\|33493, Mycgr3\|104658, Mycgr3\|71724) and 2 proteases (Mycgr3\|76021, Mycgr3\|49854) are also down-regulated and thus are unlikely involved in virulence. Surprisingly, proteins known to play a role in virulence are also down-regulated here: cerato-platanin toxin (Mycgr3\|39947), CFEM-domain effectors (Mycgr3\|94274, Mycgr3\|98580) and LysM effector (Mycgr3\|111221).
 >>
 > {: .solution}
 {: .challenge}
@@ -105,7 +105,7 @@ Another way to analyse this data is to look at the differentially regulated gene
 >
 >> ## Solution
 >> 
->> 3 SSPs are particularly highly expressed in planta (Mycgr3|77055, Mycgr3|102996, Mycgr3|111505; Mycgr3|78594 is actually not an SSP because it is predicted to be anchored in the membrane). Three secreted chloroperoxidase enzymes are highly expressed (Mycgr3|74298, Mycgr3|43487, Mycgr3|63538). Several putative transcription factors are highly up-regulated (Mycgr3|104366, Mycgr3|40797, Mycgr3|67865) and could be involved in regulating sets of pathogenicity genes. See results_exercise3.xlsx third tab.
+>> 3 SSPs are particularly highly expressed in planta (Mycgr3\|77055, Mycgr3\|102996, Mycgr3\|111505; Mycgr3\|78594 is actually not an SSP because it is predicted to be anchored in the membrane). Three secreted chloroperoxidase enzymes are highly expressed (Mycgr3\|74298, Mycgr3\|43487, Mycgr3\|63538). Several putative transcription factors are highly up-regulated (Mycgr3\|104366, Mycgr3\|40797, Mycgr3\|67865) and could be involved in regulating sets of pathogenicity genes. See results_exercise3.xlsx third tab.
 >>
 > {: .solution}
 {: .challenge}

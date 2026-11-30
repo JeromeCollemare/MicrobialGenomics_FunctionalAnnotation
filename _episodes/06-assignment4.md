@@ -46,7 +46,7 @@ Determine the proteome size of each species.
 
 > ## Question 2
 > 
-> How do you explain the differences?
+> How do you explain the differences in size?
 >
 >> ## Solution
 >> 
@@ -72,7 +72,6 @@ To facilitate further analyses when using a spreadsheet software, create a new c
 {: .challenge}
 
 Determine the size of the core proteome \(number of clusters\).
-
 For each row, you can summarize the number of species having a cluster using the formula: =SUM(IF(B2>0; 1; 0); IF(C2>0; 1; 0); IF(D2>0; 1; 0); IF(E2>0; 1; 0); IF(F2>0; 1; 0); IF(G>0; 1; 0))
 
 In the Terminal, counting can be done using this command line:
@@ -147,25 +146,17 @@ As we are interested in protein functions, we can now compare which functions ar
 
 #  Compare the gene content between different species
 
-In this exercise, you will use a **targeted approach because certain
-classes of proteins are known to play crucial roles in the adaptation of
-fungi to different ecological niches: secreted-small proteins, secreted
-proteases, CAZymes, secondary metabolites**. This targeted approach is
-commonly used as a basis for the analysis of any fungal genome. It is
-usually good to include contrasting reference genomes as controls; thus,
-functional annotations are provided for the baker’s yeast *Saccharomyces
-cerevisiae* (Sacce1) and the saprobe *Aspergillus nidulans* (Aspnid1).
+In this exercise, you will use a **targeted approach because certain classes of proteins are known to play crucial roles in the adaptation of fungi to different ecological niches: secreted-small proteins, secreted proteases, CAZymes, secondary metabolites**. This targeted approach is commonly used as a basis for the analysis of any fungal genome. It is usually good to include contrasting reference genomes as controls; thus, functional annotations are provided for the baker’s yeast *Saccharomyces cerevisiae* (Sacce1) and the saprobe *Aspergillus nidulans* (Aspnid1).
 
-Using the annotation files, compare the predicted proteome size of each
-plant pathogens to the one of *A. nidulans* and *S. cerevisiae*. Use the
-different annotation files to extract the following categories and
-sub-categories, and follow the questions to guide your analysis:
+Using the annotation files (**~/data/fungalgenomics_collemare/day2/funannot.*.txt**), compare the predicted proteome size of each plant pathogens to the one of *A. nidulans* and *S. cerevisiae*. Use the different annotation files to extract the following categories and sub-categories, and follow the questions to guide your analysis:
 
-Secretome: *Secreted-Small Proteins (SSPs) | Secreted CAZymes | Secreted peptidases/proteases*
+Secretome:
+> *Secreted-Small Proteins (SSPs) | Secreted CAZymes | Secreted peptidases/proteases*
 
-Secondary metabolite genes: *Polyketide Synthases (PKSs) | Non-Ribosomal Peptide Synthetases (NRPSs)*
+Secondary metabolite genes:
+> *Polyketide Synthases (PKSs) | Non-Ribosomal Peptide Synthetases (NRPSs)*
 
-Start with general statistics. Write a bash command that makes use of **wc** to count the total number of proteins in each annotation file. Save the results in a table.
+Let's start with general statistics. Write a bash command that makes use of **wc** to count the total number of proteins in each annotation file. Save the results in a table.
 ~~~
 $ wc -l funannot.*.txt
 ~~~
@@ -207,7 +198,10 @@ $ grep "PF02801\|PF00668" funannot.*.txt | awk '{if($2>1000) print $0}' | wc -l
 
 > ## Question 8
 > 
-> Compare the numbers between all different species. Do you find significant differences between certain species? Does it correlate with their lifestyle? Can you suggest complementary approaches that would allow making more precise assumptions? 
+> Compare the numbers between all different species.
+> Which features distinguish S. cerevisiae from filamentous fungi?
+> Which characteristics distinguish pathogens from saprotrophs?
+> Do you find significant differences between certain species? Does it correlate with their lifestyle? Can you suggest complementary approaches that would allow making more precise assumptions? 
 >
 >> ## Solution
 >> 

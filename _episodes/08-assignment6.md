@@ -15,13 +15,13 @@ keypoints:
 
 #  Background
 
-In this exercise, we want to identify a candidate biosynthetic gene cluster (BGC) for the production of taladerxine C by the fungus *Periconia macrospinosa*.
+In this exercise, we want to identify a candidate biosynthetic gene cluster (BGC) for the production of talaroderxine C by the fungus *Periconia macrospinosa*.
 
 This molecule is an aromatic polyketide with three benzene rings, of which one is reduced, it is a dimer and it is structurally related to the viriditoxin compound for which the BGC is characterized in *Paecilomyces variotii*.
 
 Based on these observations, we can elaborate several hypotheses that will guide the genome mining:
-1) The biosynthesis involves a non-reducing polyketide synthase (nrPKS) similar to vdtA in the viriditoxin pathway
-2) A multi copper oxidase (also known as laccase) is involved in making the dimer, similar to vdtB in the viriditoxin pathway
+1) The biosynthesis involves a non-reducing polyketide synthase (nrPKS) similar to VdtA in the viriditoxin pathway
+2) A multi copper oxidase (also known as laccase) is involved in making the dimer, similar to VdtB in the viriditoxin pathway
 3) A short chain dehydrogenase/reductase is involved in reducing the ring, similar to vdtF in the viriditoxin pathway
 4) The three genes in *P. macrospinosa* are homologs of the viriditoxin BGC genes
 
@@ -35,16 +35,16 @@ While fungiSMASH is running, go to the NCBI homepage (https://www.ncbi.nlm.nih.g
 
 > ## Question 1
 > 
-> Search for the vdtA (viriditoxin nrPKS) and vdtB (viriditoxin laccase) proteins in the NCBI Protein repository. Open both protein webpages in different tabes in your browser or copy the full protein sequences in fasta format in a text file
+> Search for the VdtA (viriditoxin nrPKS) and VdtB (viriditoxin laccase) proteins in the NCBI Protein repository. Open both protein webpages in different tabs in your browser or copy the full protein sequences in fasta format in a text file
 >
 >> ## Solution
 >> 
->> Protein accession numbers are A0A443HK81.1 for vdtA and A0A443HK79.1 for vdtB
+>> Protein accession numbers are A0A443HK81.1 for VdtA and A0A443HK79.1 for VdtB
 >>
 > {: .solution}
 {: .challenge}
 
-Run BlastP on NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) using the vdtA and vdtB sequences as query, and choose as Organism (in Choose search set box) *Periconia macrospinosa* (taxid:97972).
+Run BlastP on NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) using the VdtA and VdtB protein sequences as query, and choose as Organism (in Choose search set box) *Periconia macrospinosa* (taxid:97972).
 NB: use the link to Run BLAST on the protein webpages or copy paste both sequences on the BlastP webpage.
 
 Click on the accession number of the best hit for each search to access information about the *P. macrospinosa* protein and retrieve information about the CDS (“locus tag” and “coded by” which corresponds to gene IDs and scaffold number and genome coordinates).
@@ -66,11 +66,11 @@ Click on the accession number of the best hit for each search to access informat
 > {: .solution}
 {: .challenge}
 
-Now, go to the fungiSMASH results and let's try to find a candidate BGC.
+Now, go to the fungiSMASH results that should be ready, and let's try to find a candidate BGC.
 
 > ## Question 3
 > 
-> Look at the overview on top and figure out which information is provided. How many regions encoding PKSs are present in the genome (some regions encode different types and are indicated as hybrid)? A representation of the locus with gene annotation is showed when  you click on a region.
+> Look at the overview on top and figure out which information is provided in this panel. How many regions encoding PKSs are present in the genome (some regions encode different types and are indicated as hybrid)? A representation of the locus with gene annotation is showed when you click on a region.
 >
 >> ## Solution
 >> 
@@ -107,11 +107,11 @@ Use the information from the Blast analysis to identify the corresponding fungiS
 > {: .solution}
 {: .challenge}
 
-So far, the combination of BLAST and locus analysis indicate that we have found a promising BGC candidate for the production of talaroderxine C.
+So far, the combination of BLAST and locus analysis indicates that we have found a promising BGC candidate for the production of talaroderxine C.
 
 > ## Question 6
 > 
-> What is the next step to link this BGC to the production of Talaroderxine C?
+> What is the next step to link this BGC to the production of talaroderxine C?
 >
 >> ## Solution
 >> 

@@ -97,7 +97,7 @@ $ grep -v '^#' output.file | awk '{y=$3;$3="";a[y]=a[y]"\t"$1}END{for(y in a)pri
 >
 >> ## Solution
 >> 
->> The search in the dbCAN database gives much fewer results, which is logical given that only proteins that are related to carbohydrate-active enzymes are reported (8 in the case of this dataset). While for most proteins, predictions are consistent, for two, the predictions do not seem to agree (Mycgr3|100000, Mycgr3|100584). In the case of Mycgr3|100000, it could be that the prediction with dbCAN is not fully robust because the e-value is much lower than with PFAM. In the case of Mycgr3|100584, it could be similar, but the dbCAN search could also provide more precise information compared to the results with PFAM. It shows that it is good to perform the same analysis using different databases.
+>> The search in the dbCAN database gives much fewer results, which is logical given that only proteins that are related to carbohydrate-active enzymes are reported (8 in the case of this dataset). While for most proteins, predictions are consistent, for two, the predictions do not seem to agree (Mycgr3\|100000, Mycgr3\|100584). In the case of Mycgr3\|100000, it could be that the prediction with dbCAN is not fully robust because the e-value is much higher than with PFAM. In the case of Mycgr3\|100584, it could be similar, but the dbCAN search could also provide more precise information compared to the results with PFAM. It shows that it is good to perform the same analysis using different databases.
 >> 
 > {: .solution}
 {: .challenge}

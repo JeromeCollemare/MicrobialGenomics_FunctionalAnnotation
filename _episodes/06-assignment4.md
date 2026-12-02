@@ -118,12 +118,12 @@ As we are interested in protein functions, we can now compare which functions ar
 >> 
 >> proteins without function do not have any conserved domain and the cluster is annotated with "NO PFAM (100%)". A possible command line to count the number of PFAM domains is:
 >> ~~~
->> $ awk 'BEGIN{FS="\t"};{if($2>0 && $3>0 && $4>0 && $5>0 && $6>0 && $7>0) print $8}' RunId_31_counts.txt | sort | uniq -c | sort -r | head -n 10
+>> $ awk 'BEGIN{FS="\t"};{if($2>0 && $3>0 && $4>0 && $5>0 && $6>0 && $7>0) print $8}' RunId_31_counts.txt | sort | uniq -c | sort -rn | head -n 10
 >> ~~~
 >> {: .bash}
 >> Example of command line for specific proteome focusing on Clafu:
 >> ~~~
->> $ awk 'BEGIN{FS="\t"};{if($2>0 && $3==0 && $4==0 && $5==0 && $6==0 && $7==0) print $8}' RunId_31_counts.txt | sort | uniq -c | sort -r | head -n 10
+>> $ awk 'BEGIN{FS="\t"};{if($2>0 && $3==0 && $4==0 && $5==0 && $6==0 && $7==0) print $8}' RunId_31_counts.txt | sort | uniq -c | sort -rn | head -n 10
 >> ~~~
 >> {: .bash}
 >> Out of the 5,768 clusters in the core proteome, 774 are not assigned any function (13% of the core proteome) and thus 4,994 proteins are assigned a function. In the specific proteomes, the numbers of proteins without function vary from 606 in Seppo to 2914 in Mycfi, but they represent between 85 and 95% of the specific proteomes.
